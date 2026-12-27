@@ -200,6 +200,14 @@ The program runs as user 65532. Docker gives a new volume to that user. If you m
 of the machine instead and the log says it *cannot keep the key*, give it the folder:
 `sudo chown 65532:65532 <folder>`.
 
+`cd ~/meet-node/packages/littlea-meet-node-*/
+sudo ./install.sh --link`
+
+`nc -vz 203.0.113.7 7443`
+
+`LITTLEA_MEET_NODES="littlea-node://first… littlea-node://second…" packaging/macos/package-meet.sh`
+
+
 ## What is here
 
 | | |
@@ -212,3 +220,4 @@ of the machine instead and the log says it *cannot keep the key*, give it the fo
 LittleA is under the [MIT licence](LICENSE-MIT) or the [Apache licence 2.0](LICENSE-APACHE), as you
 choose. `THIRD_PARTY_LICENSES.txt` and `THIRD_PARTY_RUST.txt` in each package have those of the
 software it is built with.
+
