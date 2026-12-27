@@ -207,6 +207,7 @@ sudo ./install.sh --link`
 
 `LITTLEA_MEET_NODES="littlea-node://first… littlea-node://second…" packaging/macos/package-meet.sh`
 
+`LITTLEA_MEET_NODES="littlea-node://first… littlea-node://second…" packaging/ios/package-meet.sh --team GYB67KYAAB --install 00008120-001C021E3ED2201E`
 
 ## What is here
 
