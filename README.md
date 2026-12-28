@@ -53,7 +53,8 @@ with the machine, and again if it stops.
 
 - A machine that does not know its public address, as at some hosting companies, asks for it:
   `sudo ./install.sh --address 203.0.113.7`. A name such as `meet.example.com` works too, and
-  can move to another machine later. It may have an IPv4 and an IPv6 address, when the IPv6 one is
+  can move to another machine later. A machine with a private IPv4 address and a public IPv6 one
+  asks too, and names the IPv6 one, for when it has no public IPv4 address. A name may have an IPv4 and an IPv6 address, when the IPv6 one is
   the machine's own.
 - If the hosting company has a **firewall** of its own, open the port there as well, for TCP
   and for UDP. The one on the machine is opened for you.
@@ -140,7 +141,8 @@ because pictures are most of it.
   watches it, a small one 0.2, and a shared screen 2.7.
 - **`--most` is the limit**, in Mbit/s over all meetings, and is 100 unless you say otherwise.
   Passing on 100 Mbit/s for an hour is 45 GB. Beyond the limit people lose pictures, large
-  faces first, and still hear each other. What is written and sent as files is not counted.
+  faces first, and still hear each other. That order holds within a meeting: one that began earlier
+  keeps what it has. What is written and sent as files is not counted.
 
 ```sh
 sudo ./install.sh --most 40
@@ -163,7 +165,7 @@ host does.
 
 ## When it does not work
 
-- **The app says it "cannot reach the meeting at" the address.** The port is closed for TCP, or the
+- **The app says it "cannot reach the meeting" or "the node".** The port is closed for TCP, or the
   address is wrong. From another machine, `nc -vz <address> 7443` says whether it is open.
 - **Pictures take some seconds to come, or people get in and see and hear nobody.** The port is
   closed for UDP. That is the usual mistake in a hosting company's firewall, where the two are
